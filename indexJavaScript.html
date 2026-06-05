@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia del Café</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<style>
+
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .main-section {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    
+            /*-- Media Queries para diseño responsivo Tablet */
+
+    @media (min-width: 600px) {
+        header {
+            flex-direction: row;
+            text-align: left;
+            gap: 1rem;
+        }
+            .main-section {
+                grid-template-columns: 1fr 1fr;
+            }   
+    }     
+    
+            /* Media Queries para diseño responsivo Desktop */
+    
+    @media (min-width: 900px) {
+        header {
+            padding: 2rem;
+        }   
+        .main-section {
+            grid-template-columns: 2fr 1fr;
+        }
+        .card {
+            height: 100%;
+        }
+    }
+
+</style>
+</head>
+
+<body>
+    <nav class="navbar d-flex justify-content-between align-items-center px-4;">
+        <span>☕Historia del Café</span>
+        <div class="d-flex gap-3">
+            <a href="#inicio">Inicio</a>
+            <a href="#historia">Historia</a>
+            <a href="#tipos-de-cafe">Tipos de Café</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </nav>
+                 
+          
+    <div  class="container mx-auto px-4">
+
+    <body class="bg-info"></body>
+<header>
+  <div class="d-flex flex-column align-items-center text-center p-4">
+    <img src="Assets/cafe.jpg" class="img-fluid rounded" alt="Café" width="300" height="200">
+        <h1>La historia del café</h1>
+        <p>Descubre el origen de la bebida más consumida en el mundo</p>
+    </div>
+</header>
+
+    <section class="main-section">
+
+        <article> 
+            <h2>EL ORIGEN DEL CAFÉ: Descubre su historia</h2>        
+            <p>
+                Es una de las bebidas más consumidas en el mundo, omnipresente en nuestro país.
+                Sin el café no se entienden desayunos ni sobremesas. Pero además de ser una de las
+                bebidas más consumidas en el mundo, el origen del café es una historia llena de
+                curiosidades.La historia del café empieza en el cuerno de África, en Etiopía, sobre
+                el siglo IX. Se sabe el origen geográfico, la provincia de Kaffa, pero no el momento
+                exacto, ya que no existen documentos sobre cuándo el hombre empezó a consumir granos de café.
+            </p>
+            <p> Desde Etiopía, el café viajó a Arabia, donde los árabes fueron los primeros en cultivarlo y comercializarlo.
+            Hacia el siglo XV ya existían cafeterías en Estambul, El Cairo y La Meca, convirtiéndose en centros de reunión social.</p>
+            <p>En el siglo XVII, el café llegó a Europa, donde se popularizó rápidamente.
+            En Inglaterra, las cafeterías se convirtieron en lugares de encuentro para intelectuales y artistas,
+            mientras que en Francia, el café se asoció con la cultura y la sofisticación.</p>
+
+            <!-- Tarjetas de datos — Flexbox wrap -->
+    <div class="d-flex flex-column gap-3">
+    <div class="card">
+            <div class="card">
+            <div class="card-body">
+            <h5 class="card-title">Origen</h5>
+            <P>Etiopía,provincia de Kaffa — siglo IX</P>
+            </div>
+        </div>
+    </div>
+
+    <div class="d-flex flex-column gap-3">
+    <div class="card">
+            <div class="card">
+            <div class="card-body">
+            <h5 class="card-title">Expansión</h5>
+            <p>Arabia — siglo XV</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="d-flex flex-column gap-3">
+        <div class="card">
+            <div class="card">
+            <div class="card-body">
+            <h5 class="card-title">Europa</h5>
+            <p>Inglaterra y Francia — siglo XVII</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+</article>
+        
+    <aside class="col-md-30 p-5">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">☕Datos curiosos</h5>
+          <p class="fw-bold text-decoration-underline">Sobre el descubrimiento</p>
+
+Se dice que fue un pastor etíope llamado Kaldi quien descubrió el café al notar que sus cabras no dormían después de comer ciertas bayas rojas — pero esto es más leyenda que historia comprobada.
+
+<p class="fw-bold text-decoration-underline">Sobre Arabia</p>
+
+En el siglo XV, el café fue prohibido varias veces en Arabia y el Imperio Otomano porque las cafeterías se volvieron centros de debate político, lo que incomodaba a los gobernantes.
+
+<p class="fw-bold text-decoration-underline">Sobre Europa</p>
+
+El café llegó a Europa siendo llamado "el vino del Islam" — la Iglesia Católica quería prohibirlo, pero el Papa Clemente VIII lo probó y le gustó tanto que lo bendijo.
+
+<p class="fw-bold text-decoration-underline">Dato global</p>
+
+El café es la segunda mercancía más comercializada del mundo, después del petróleo.
+
+<p class="fw-bold text-decoration-underline">Dato científico</p>
+
+La planta del café puede vivir hasta 100 años y solo produce frutos maduros una vez al año.</p>
+        </div>
+      </div>
+    </aside>
+    </section>
+  </div>
+</div>
+
+<footer>
+                    <p>Todos los derechos reservados</p>
+</footer>
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
+    <button onclick="scrollToTop()" class="btn btn-primary position-fixed bottom-0 end-0 m-4">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+</body>
+</html>
